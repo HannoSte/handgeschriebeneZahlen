@@ -13,4 +13,5 @@ Dies ist erforderlich, da die verwendete Loss-Funktion NLLLoss bereits logarithm
 Um die tatsächlichen Wahrscheinlichkeiten zu erhalten, muss auf die Ausgaben des neuronalen Netzes die e-Funktion angewendet werden.
 
 Interface (main.py) entwickelt von https://github.com/JustusTr
+
 Neuronales Netz (neuronales_netz.py) entwickelt von https://github.com/HannoSte
